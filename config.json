@@ -1,0 +1,34 @@
+{
+  "input": "状態遷移図_v100.xlsx",
+  "output_dir": "pdf",
+  "paper_size": "A4",
+  "orientation": "auto",
+  "default_zoom": 100,
+  "min_zoom": 60,
+  "escalate_paper_to": ["A3"],
+  "margins_inch": {
+    "left": 0.5,
+    "right": 0.5,
+    "top": 0.75,
+    "bottom": 0.75
+  },
+  "compact_margins_inch": {
+    "left": 0.5,
+    "right": 0.5,
+    "top": 0,
+    "bottom": 0
+  },
+  "scan_max_rows": 2000,
+  "scan_max_cols": 200,
+  "header_row_count": 1,
+  "header_scan_max_rows": 20,
+  "header_data_threshold": 6,
+  "center_horizontally": false,
+  "center_vertically": false,
+  "excel_visible": false,
+  "pdf_quality": "standard",
+  "filename_pattern": "{workbook}_{sheet}.pdf",
+  "temp_filename_pattern": "_tmp_{workbook}_{sheet}_block{block}.pdf",
+  "include_hidden_sheets": false,
+  "max_paper_side_inch": 17.5
+}
